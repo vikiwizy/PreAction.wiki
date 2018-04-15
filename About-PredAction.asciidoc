@@ -1,0 +1,3 @@
+Welcome to the PreAction wiki!
+
+PredAction is simply a livestock productivity prediction software that would attempt prediction of Livestock productivity using the bayesian network technique.
